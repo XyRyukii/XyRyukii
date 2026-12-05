@@ -42,8 +42,8 @@ Im a first year Information Technology student in Class 1A2, currently living in
 
 <h3>pinned</h3>
 
-- [game_bid_beta](https://github.com/XyRyukii/game_bid_beta) game bid kartu gantian 1 hp buat 2-3 pemain
-- tracker film dan komik lagi dibikin
-- ai agent lokal pakai langchain lagi dibikin
+- [game_bid_beta](https://github.com/XyRyukii/game_bid_beta) game bid kartu
+- tracker film dan komik soon
+- ai agent lokal pakai langchain soon
 
 <p align="center"><i>Thank You</i></p>
