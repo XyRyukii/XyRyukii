@@ -1,30 +1,33 @@
-<h1 align="center">Hi 👋, I'm Athelstan</h1>
-<h3 align="center">Mahasiswa yang suka explore apapun — dan pengen tidur 😴</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Athelstan&fontSize=55&fontColor=ffffff&animation=fadeIn" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7C3AED&center=true&vCenter=true&width=480&lines=Suka+Explore+Apapun;Belajar+Coding+Pelan-Pelan;Bangun+Proyek%2C+Bukan+Cuma+Tugas;Mahasiswa+%7C+Developer+in+Progress" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&lines=yo%2C+halo+gw+Athelstan+%F0%9F%91%8B;gabut%3F+ngoding+aja+dulu;pengen+tidur+tapi+tugas+jalan+terus+%F0%9F%98%B4;suka+explore+apapun%2C+serius" alt="typing" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=XyRyukii&label=Profile%20views&color=7C3AED&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/XyRyukii?label=Followers&style=flat&color=7C3AED" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=XyRyukii&label=yang+ngintip&color=7C3AED&style=flat" />
+  <img src="https://img.shields.io/github/followers/XyRyukii?label=followers&style=flat&color=7C3AED" />
 </p>
 
----
-
-### 👨‍💻 About Me
-
-- 🎓 Mahasiswa, lagi fokus belajar dan ngerjain tugas kuliah sambil bangun skill coding
-- 💡 Suka explore apapun — dari bahasa baru, framework baru, sampai hal random di internet
-- 🌱 Lagi mendalami **JavaScript / TypeScript, Python, dan Web Development**
-- 😴 Bio jujur: *Pengen Tidur* — tapi tetap ngoding
-- 📫 Paling gampang ditemui di GitHub: [@XyRyukii](https://github.com/XyRyukii)
+<h3 align="center">yo, selamat datang di pojokan gw di github. santai aja, jangan tegang-tegang amat.</h3>
 
 ---
 
-### 🛠️ Tech Stack
+### 👀 tentang gw, singkat aja
 
-**Bahasa Pemrograman**
+- 🎓 mahasiswa, masih belajar, masih sering bingung juga wkwk
+- 💡 suka explore apapun. nemu hal random di internet? gw cobain.
+- 💻 lagi asik-asiknya ngoding, dari web sampe hal-hal aneh lainnya
+- 😴 jujur aja, gw pengen tidur. tapi ya tugas tetep jalan
+- ☕ kalo lagi gabut biasanya malah buka-buka repo orang, siapa tau dapet ide
+
+> intinya: gw bukan suhu, bukan pro, cuma anak kuliah yang penasaran mulu.
+
+---
+
+### 🧰 senjata gw
+
+**bahasa yang gw pake**
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
@@ -34,7 +37,7 @@
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
 </p>
 
-**Frontend**
+**frontend, biar tampilannya nggak sepi**
 <p>
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
@@ -44,7 +47,7 @@
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
 </p>
 
-**Backend & Database**
+**backend + database, biar nggak cuma tampilan doang**
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
@@ -55,7 +58,7 @@
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
 </p>
 
-**DevOps & Tools**
+**tools lain, yang nemenin gw ngoding**
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
@@ -67,42 +70,29 @@
 
 ---
 
-### 📊 GitHub Stats
+### 🔥 streak gw, biar keliatan rajin dikit
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=XyRyukii&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=XyRyukii&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=XyRyukii&theme=tokyonight&hide_border=true" alt="streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=XyRyukii&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=XyRyukii&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="100%" />
-</p>
+<p align="center"><i>kadang rajin, kadang ilang. namanya juga mahasiswa.</i></p>
 
 ---
 
-### 🚀 Yang Lagi Aku Kerjain
+### 🚀 lagi ngapain sekarang?
 
-- 📚 Tugas kuliah & belajar konsep dasar sampai advanced
-- 💻 Bangun proyek kecil buat latihan — dari web sederhana sampai full-stack
-- ✨ Poles profil GitHub ini biar makin rapi dan gampang dibaca
+- 📚 ngerjain tugas kuliah, belajar konsepnya pelan-pelan
+- 💻 bikin proyek kecil buat latihan, biar nggak cuma teori doang
+- 🎯 pengen profil ini makin enak diliat, makanya gw poles terus
 
-> Punya ide proyek atau tugas yang mau dikerjain bareng? Buka issue di repo ini atau DM aku di GitHub.
-
----
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=XyRyukii&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="Trophies" />
-</p>
+kalo lu punya ide proyek, atau mau ngajak collab tugas, gas aja. buka issue di repo ini, atau sapa gw di github.
 
 ---
 
 <p align="center">
-  <i>"Explore apapun, belajar pelan-pelan, tidur cukup — terus ngoding lagi."</i><br>
-  — Athelstan / XyRyukii
+  <i>"explore apapun, belajar santai, tidur cukup, ngoding lagi."</i><br>
+  — athelstan, alias xyryukii
 </p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
