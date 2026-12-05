@@ -22,7 +22,22 @@ I'm a first year Information Technology student in Class 1A2, currently living i
 <h3>xyryukii's contribution graph</h3>
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=XyRyukii&background=050b1a&border=1e6fe0&ring=4fd1ff&fire=4fd1ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=4fd1ff&sideLabels=9fd8ff&dates=6f9fc9" alt="GitHub Streak">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=XyRyukii&theme=monochrome" alt="Contribution Graph">
+</p>
+
+<table>
+  <tr>
+    <td>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=XyRyukii&theme=monochrome" alt="Stats">
+    </td>
+    <td>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=XyRyukii&theme=monochrome&utcOffset=7" alt="Productive Time">
+    </td>
+  </tr>
+</table>
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=XyRyukii&background=000000&border=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=bbbbbb&dates=888888" alt="GitHub Streak">
 </p>
 
 <h3>pinned</h3>
