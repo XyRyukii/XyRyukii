@@ -31,4 +31,4 @@ I'm a first year Information Technology student in Class 1A2, currently living i
 - tracker film dan komik — lagi dibikin
 - ai agent lokal pakai langchain — lagi dibikin
 
-<p align="center"><i>memento mori</i></p>
+<p align="center"><i>Thank You</i></p>
