@@ -4,7 +4,7 @@
 
 <h3>about</h3>
 
-I'm a first year Information Technology student in Class 1A2, currently living in Tangerang. I enjoy exploring new things, especially experimenting with Python. Lately, I've been working on some small side projects just for fun and practice.
+Im a first year Information Technology student in Class 1A2, currently living in Tangerang. I enjoy exploring new things, especially experimenting with Python. Lately, I've been working on some small side projects just for fun and practice.
 
 <a href="https://github.com/XyRyukii">github.com/XyRyukii</a>
 
