@@ -4,7 +4,7 @@
 
 <h3>about</h3>
 
-mahasiswa teknologi informasi semester 1, kelas 1a2, tinggal di tangerang. suka ngoprek hal baru, apalagi di python. lagi iseng bikin proyek kecil-kecilan buat latihan: game kartu, tracker film dan komik, sama ai agent yang jalan lokal di laptop.
+I'm a first year Information Technology student in Class 1A2, currently living in Tangerang. I enjoy exploring new things, especially experimenting with Python. Lately, I've been working on some small side projects just for fun and practice, like a card game, a movie and comic tracker, and a locally running AI agent on my laptop.
 
 <a href="https://github.com/XyRyukii">github.com/XyRyukii</a>
 
@@ -14,10 +14,10 @@ mahasiswa teknologi informasi semester 1, kelas 1a2, tinggal di tangerang. suka 
   <img src="https://skillicons.dev/icons?i=py,js,html,css,git,github,md" alt="skills">
 </p>
 
-- languages: python • javascript • html • css
-- lagi belajar: langchain • ai agent lokal
+- languages: python • javascript • html • css • c++
+- lagi belajar: langchain • ai agent lokal • C#
 - tools: git • github • markdown
-- proyek: game kartu • tracker film dan komik • ai agent lokal
+- proyek: game kartu • tracker film dan komik • ai agent lokal LLM
 
 <h3>xyryukii's contribution graph</h3>
 
