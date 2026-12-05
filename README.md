@@ -1,61 +1,57 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0A1931&height=200&section=header&text=Welcome%20to%20Athelstan's%20GitHub&fontSize=38&fontColor=FFFFFF&animation=fadeIn" />
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=yo%2C+halo+gw+Athelstan+%F0%9F%91%8B;masih+belajar%2C+masih+penasaran+mulu;Python+%7C+HTML+%7C+CSS+%7C+JavaScript;Memento+Mori+-+waktunya+ngoding+%F0%9F%8C%99" alt="typing" />
+  <img src="assets/banner.svg" alt="Welcome to XyRyukii's GitHub" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=XyRyukii&label=yang+ngintip&color=38BDF8&style=flat" />
-  <img src="https://img.shields.io/github/followers/XyRyukii?label=followers&style=flat&color=38BDF8" />
+  <a href="https://github.com/XyRyukii"><img src="https://img.shields.io/badge/GitHub-XyRyukii-050b1a?style=for-the-badge&logo=github&logoColor=4fd1ff" alt="GitHub"></a>
+  <!-- Tambah sosmed lain di sini, contoh:
+  <a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/Instagram-050b1a?style=for-the-badge&logo=instagram&logoColor=4fd1ff" alt="Instagram"></a>
+  -->
 </p>
 
----
+<h2 align="center">🌙 About Me</h2>
+<p align="center"><img src="assets/divider.svg" width="100%" height="6" alt=""></p>
 
-### 🌙 Tentang Gw
-
-halo, gw Athelstan. mahasiswa Teknologi Informasi semester 1, kelas 1A2, tinggal di Tangerang.
-
-- 🎓 lagi belajar coding, sekarang fokusnya Python dulu
-- 🎮 suka story games, apalagi yang temanya gelap-gelapan kayak Persona 3 Reload
-- 🎨 suka yang kreatif-kreatif: design, coding, animasi, gambar
-- 💻 lagi bikin game bid kartu bareng temen, namanya Bid Card Game
-- 😴 pengen tidur, tapi tugas jalan terus, ya gitu lah
-
-> Memento Mori: waktu jalan terus, jadi pake buat bikin yang seru.
-
----
-
-### 🛠️ Tech yang Dipake
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-</p>
-
----
-
-### 📊 Statistik
+<table>
+  <tr>
+    <td valign="middle">
+      Halo! Aku <b>Permana</b> (XyRyukii), mahasiswa Teknologi Informasi. Suka ngoprek hal baru, apalagi di Python.
+      Lagi iseng bikin proyek kecil-kecilan buat latihan: game kartu, tracker film dan komik, sama AI agent yang jalan lokal di laptop.
+    </td>
+    <td width="260" align="center">
+      <img src="assets/dark-hour.svg" width="240" alt="Dark Hour">
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=XyRyukii&theme=dark&background=0B1D3A&ring=38BDF8&fire=FF2D55&currStreakLabel=38BDF8&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9DB4D6" alt="streak" />
+  🎓 Kuliah Teknologi Informasi<br>
+  🐍 Lagi sering pakai Python<br>
+  🤖 Belajar bikin AI agent pakai LangChain<br>
+  🌙 Profil ini temanya Persona 3 Reload
 </p>
 
-> stats lain lagi error, jadi ini dulu. contribution graph-nya ada di bawah profil (bawaan GitHub).
+<h2 align="center">⚔️ Technologies</h2>
+<p align="center"><img src="assets/divider.svg" width="100%" height="6" alt=""></p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-050b1a?style=for-the-badge&logo=python&logoColor=4fd1ff" alt="Python">
+  <img src="https://img.shields.io/badge/LangChain-050b1a?style=for-the-badge&logo=langchain&logoColor=4fd1ff" alt="LangChain">
+  <img src="https://img.shields.io/badge/Git-050b1a?style=for-the-badge&logo=git&logoColor=4fd1ff" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-050b1a?style=for-the-badge&logo=github&logoColor=4fd1ff" alt="GitHub">
+  <img src="https://img.shields.io/badge/Markdown-050b1a?style=for-the-badge&logo=markdown&logoColor=4fd1ff" alt="Markdown">
+</p>
 
-### 🎮 Project
+<h2 align="center">📈 Statistics</h2>
+<p align="center"><img src="assets/divider.svg" width="100%" height="6" alt=""></p>
 
-- **Bid Card Game**: game bid kartu gantian di 1 HP, 2-3 pemain, tema diacak tiap game. repo: [XyRyukii/game_bid_beta](https://github.com/XyRyukii/game_bid_beta)
-- **Mr.Slebew**: repo lama gw, dari 2022
-- **Project**: tempat nyimpen project kuliah
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=XyRyukii&show_icons=true&bg_color=050b1a&title_color=4fd1ff&text_color=dff4ff&icon_color=1e8bff&border_color=1e6fe0&ring_color=4fd1ff&custom_title=XyRyukii%27s%20GitHub%20Stats" alt="GitHub Stats">
+  <img height="170" src="https://streak-stats.demolab.com?user=XyRyukii&background=050b1a&border=1e6fe0&ring=4fd1ff&fire=4fd1ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=4fd1ff&sideLabels=9fd8ff&dates=6f9fc9" alt="GitHub Streak">
+</p>
 
----
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=XyRyukii&bg_color=050b1a&color=4fd1ff&line=1e8bff&point=ffffff&area=true&area_color=1e6fe0&border_color=1e6fe0&custom_title=XyRyukii%27s%20Contribution%20Graph" alt="Contribution Graph" width="100%">
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0A1931&height=120&section=footer&text=Memento%20Mori&fontSize=28&fontColor=38BDF8&animation=fadeIn" />
+<p align="center"><i>Memento Mori</i></p>
