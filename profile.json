@@ -1,0 +1,162 @@
+{
+    "about": {
+        "items": [
+            {
+                "icon": "school",
+                "label": "information technology, class 1a2"
+            },
+            {
+                "icon": "location_on",
+                "label": "tangerang, indonesia"
+            },
+            {
+                "icon": "code",
+                "label": "lagi belajar langchain, ai agent lokal, dan c#"
+            },
+            {
+                "icon": "sports_esports",
+                "label": "bikin game kartu, tracker film dan komik, ai agent lokal llm"
+            }
+        ],
+        "title": "about"
+    },
+    "buttons": {
+        "items": [
+            {
+                "icon": "book_2",
+                "label": "All repositories",
+                "style": "tonal",
+                "url": "https://github.com/XyRyukii?tab=repositories"
+            }
+        ]
+    },
+    "hero": {
+        "avatarShape": "sunny",
+        "chips": [
+            {
+                "icon": "brand:python",
+                "label": "Python"
+            },
+            {
+                "icon": "brand:javascript",
+                "label": "JavaScript"
+            },
+            {
+                "icon": "brand:cplusplus",
+                "label": "C++"
+            }
+        ],
+        "greeting": "haiii, i'm",
+        "name": "zar",
+        "subtitle": "first year information technology student\nlagi seneng ngulik python dan bikin side project kecil-kecilan",
+        "typing": true
+    },
+    "hidden": [],
+    "iconFill": true,
+    "login": "XyRyukii",
+    "motion": true,
+    "order": [
+        "hero",
+        "socials",
+        "about",
+        "stack",
+        "projects",
+        "stats",
+        "streak",
+        "wave",
+        "buttons"
+    ],
+    "projects": {
+        "empty": "belum ada deskripsi",
+        "fork": "Fork",
+        "overrides": {},
+        "repos": [
+            "game_bid_beta"
+        ],
+        "source": "pinned"
+    },
+    "scheme": "monochrome",
+    "seed": "#BDF2FF",
+    "seedFromAvatar": true,
+    "socials": {
+        "card": true,
+        "fill": "tonal",
+        "items": [
+            {
+                "icon": "brand:instagram",
+                "url": "https://www.instagram.com/ezarthf_"
+            },
+            {
+                "icon": "brand:github",
+                "url": "https://github.com/XyRyukii"
+            }
+        ],
+        "shape": "soft",
+        "variant": "chip"
+    },
+    "stack": {
+        "groups": [
+            {
+                "items": [
+                    {
+                        "icon": "brand:python",
+                        "label": "Python"
+                    },
+                    {
+                        "icon": "brand:javascript",
+                        "label": "JavaScript"
+                    },
+                    {
+                        "icon": "brand:html5",
+                        "label": "HTML"
+                    },
+                    {
+                        "icon": "brand:css",
+                        "label": "CSS"
+                    },
+                    {
+                        "icon": "brand:cplusplus",
+                        "label": "C++"
+                    }
+                ],
+                "title": "languages"
+            },
+            {
+                "items": [
+                    {
+                        "icon": "brand:git",
+                        "label": "Git"
+                    },
+                    {
+                        "icon": "brand:github",
+                        "label": "GitHub"
+                    },
+                    {
+                        "icon": "brand:markdown",
+                        "label": "Markdown"
+                    }
+                ],
+                "title": "tools"
+            }
+        ],
+        "title": "core skills"
+    },
+    "stats": {
+        "calendar": "Last 21 days",
+        "contributions": "Contributions this year",
+        "followers": "Followers",
+        "languages": "Languages across my repositories",
+        "repos": "Public repos",
+        "showLanguages": true,
+        "stars": "Stars earned",
+        "title": "GitHub activity",
+        "weekdays": "SMTWTFS"
+    },
+    "streak": {
+        "current": "Current streak",
+        "days": "days",
+        "longest": "Longest this year",
+        "title": "Streak"
+    },
+    "version": 1
+}
