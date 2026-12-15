@@ -1,49 +1,21 @@
-<p align="center">
-  <img src="assets/thumbnail.jpg" alt="thumbnail" width="100%">
-</p>
+<div align="center">
 
-<h3>about</h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="haiii, i&#x27;m zar"></picture>
 
-Im a first year Information Technology student in Class 1A2, currently living in Tangerang. I enjoy exploring new things, especially experimenting with Python. Lately, I've been working on some small side projects just for fun and practice.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="32.573%" alt=""></picture><a href="https://www.instagram.com/ezarthf_"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="18.836%" alt="instagram"></picture></a><a href="https://github.com/XyRyukii"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="16.014%" alt="github"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="32.573%" alt=""></picture>
 
-<a href="https://github.com/XyRyukii">github.com/XyRyukii</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="about"></picture>
 
-<h3>core skills</h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="core skills"></picture>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,js,html,css,git,github,md" alt="skills">
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
-- languages: python • javascript • html • css • c++
-- lagi belajar: langchain • ai agent lokal • C#
-- tools: git • github • markdown
-- proyek: game kartu • tracker film dan komik • ai agent lokal LLM
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
-<h3>xyryukii's contribution graph</h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=XyRyukii&theme=monochrome" alt="Contribution Graph">
-</p>
+<a href="https://github.com/XyRyukii?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="All repositories"></picture></a>
 
-<table>
-  <tr>
-    <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=XyRyukii&theme=monochrome" alt="Stats">
-    </td>
-    <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=XyRyukii&theme=monochrome&utcOffset=7" alt="Productive Time">
-    </td>
-  </tr>
-</table>
+<a href="https://metawka.github.io/expressive-profile/?from=XyRyukii"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
-<p>
-  <img src="https://streak-stats.demolab.com?user=XyRyukii&background=000000&border=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=bbbbbb&dates=888888" alt="GitHub Streak">
-</p>
-
-<h3>pinned</h3>
-
-- [game_bid_beta](https://github.com/XyRyukii/game_bid_beta) game bid kartu
-- tracker film dan komik soon
-- ai agent lokal pakai langchain soon
-
-<p align="center"><i>Thank You</i></p>
+</div>
