@@ -3,19 +3,19 @@
         "items": [
             {
                 "icon": "school",
-                "label": "information technology, class 1a2"
+                "label": "kuliah ti, kelas 1a2"
             },
             {
                 "icon": "location_on",
-                "label": "tangerang, indonesia"
+                "label": "tinggal di tangerang"
             },
             {
                 "icon": "code",
-                "label": "lagi belajar langchain, ai agent lokal, dan c#"
+                "label": "lagi ngulik langchain, ai agent, sama c#"
             },
             {
                 "icon": "sports_esports",
-                "label": "bikin game kartu, tracker film dan komik, ai agent lokal llm"
+                "label": "bikin game kartu, tracker film, sama ai agent iseng"
             }
         ],
         "title": "about"
@@ -48,7 +48,7 @@
         ],
         "greeting": "haiii, i'm",
         "name": "zar",
-        "subtitle": "first year information technology student\nlagi seneng ngulik python dan bikin side project kecil-kecilan",
+        "subtitle": "anak ti semester 1, lagi seneng senengnya\nngulik python sama bikin project iseng",
         "typing": true
     },
     "hidden": [],
