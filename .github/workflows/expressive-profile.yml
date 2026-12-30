@@ -2,7 +2,7 @@ name: Expressive Profile
 
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "17 * * * *" # Runs at 17 minutes past the hour
   workflow_dispatch:
   push:
     paths:
@@ -20,3 +20,6 @@ jobs:
       - uses: metawka/expressive-profile@39d5cb035365bea9b5069d798ab1bb201aa36c61
         with:
           token: ${{ secrets.PROFILE_TOKEN || github.token }}
+      - name: Remove Expressive Profile credit
+        run: |
+          sed -i '/Made with Expressive Profile/d; /metawka\.github\.io\/expressive-profile/d' README.md
