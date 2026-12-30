@@ -1,23 +1,10 @@
 {
- "key": "e98c49e4",
- "stars": 1,
- "contributions": 34,
- "repos": 2,
+ "key": "d365afdb",
+ "stars": 0,
+ "contributions": 23,
+ "repos": 1,
  "followers": 0,
- "languages": [
-  [
-   "JavaScript",
-   54825
-  ],
-  [
-   "CSS",
-   25366
-  ],
-  [
-   "HTML",
-   11075
-  ]
- ],
+ "languages": [],
  "days": [
   [
    {
@@ -110,7 +97,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 30,
     "today": true
    },
@@ -120,20 +107,11 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 2
  },
  "pins": [],
  "all": [
-  {
-   "name": "game_bid_beta",
-   "url": "https://github.com/XyRyukii/game_bid_beta",
-   "text": "Game bid tema acak, ada tingkatanya, ada 4 slot card masing masing orang, dan 1 tingkatan 1 card pilihan untuk tingkat gold/tertinggi akan di buat pilihan 2 card, dan sistem bid waktu 15 detik setiap player, saat bid dilawan maka waktu 15 detik reset lagi sampai lawan pass/waktu 15 detik habis",
-   "fork": false,
-   "stars": 1,
-   "language": "JavaScript",
-   "topics": []
-  },
   {
    "name": "XyRyukii",
    "url": "https://github.com/XyRyukii/XyRyukii",
