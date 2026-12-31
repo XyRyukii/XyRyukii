@@ -3,28 +3,28 @@
         "items": [
             {
                 "icon": "school",
-                "label": "kuliah di untara, kelas 1a2"
+                "label": "studying at Untara, class 1A2"
             },
             {
                 "icon": "location_on",
-                "label": "tinggal di balaraja, tangerang"
+                "label": "living in Balaraja, Tangerang"
             },
             {
                 "icon": "code",
-                "label": "lagi belajar python sama javascript"
+                "label": "currently learning Python and JavaScript"
             },
             {
                 "icon": "sports_esports",
-                "label": "suka bikin project iseng pas lagi gabut"
+                "label": "enjoys making random projects when bored"
             }
         ],
-        "title": "tentang aku"
+        "title": "about me"
     },
     "buttons": {
         "items": [
             {
                 "icon": "book_2",
-                "label": "semua repo",
+                "label": "all repositories",
                 "style": "tonal",
                 "url": "https://github.com/XyRyukii?tab=repositories"
             }
@@ -46,9 +46,9 @@
                 "label": "Java"
             }
         ],
-        "greeting": "haii, aku",
+        "greeting": "hi, I'm",
         "name": "zar",
-        "subtitle": "masih kuliah ti semester 1\nlagi belajar ngoding pelan pelan",
+        "subtitle": "first semester IT student from Indonesia\nlearning to code, step by step",
         "typing": true
     },
     "hidden": [],
@@ -67,7 +67,7 @@
         "buttons"
     ],
     "projects": {
-        "empty": "belum ada deskripsi",
+        "empty": "no description yet",
         "fork": "Fork",
         "overrides": {},
         "repos": [
@@ -119,7 +119,7 @@
                         "label": "C++"
                     }
                 ],
-                "title": "bahasa"
+                "title": "languages"
             },
             {
                 "items": [
@@ -139,23 +139,23 @@
                 "title": "tools"
             }
         ],
-        "title": "yang lagi dipelajari"
+        "title": "currently learning"
     },
     "stats": {
-        "calendar": "21 hari terakhir",
-        "contributions": "kontribusi tahun ini",
-        "followers": "pengikut",
-        "languages": "bahasa di repo ku",
-        "repos": "repo publik",
+        "calendar": "last 21 days",
+        "contributions": "contributions this year",
+        "followers": "followers",
+        "languages": "languages in my repos",
+        "repos": "public repos",
         "showLanguages": true,
-        "stars": "bintang",
-        "title": "aktivitas github",
+        "stars": "stars",
+        "title": "GitHub activity",
         "weekdays": "SMTWTFS"
     },
     "streak": {
-        "current": "streak sekarang",
-        "days": "hari",
-        "longest": "paling lama tahun ini",
+        "current": "current streak",
+        "days": "days",
+        "longest": "longest this year",
         "title": "streak"
     },
     "version": 1
