@@ -1,10 +1,15 @@
 {
- "key": "d29c3489",
- "stars": 0,
- "contributions": 27,
- "repos": 1,
+ "key": "2808dacd",
+ "stars": 1,
+ "contributions": 31,
+ "repos": 2,
  "followers": 0,
- "languages": [],
+ "languages": [
+  [
+   "Java",
+   65100
+  ]
+ ],
  "days": [
   [
    {
@@ -92,12 +97,12 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 4,
     "day": 29,
     "today": false
    },
    {
-    "c": 3,
+    "c": 4,
     "day": 30,
     "today": false
    },
@@ -120,6 +125,15 @@
  },
  "pins": [],
  "all": [
+  {
+   "name": "Aplikasi-Meowney",
+   "url": "https://github.com/XyRyukii/Aplikasi-Meowney",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
   {
    "name": "XyRyukii",
    "url": "https://github.com/XyRyukii/XyRyukii",
